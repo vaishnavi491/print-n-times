@@ -1,0 +1,6 @@
+#You are given an integer ‘n’.
+#Print “Coding Ninjas ” ‘n’ times, without using a loop.
+
+vector<string> printNTimes(int n) {
+	 return vector<string>(n, "Coding Ninjas"); // Creates a vector with 'n' copies
+}
